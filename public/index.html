@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard LoRa - Sensores</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <!-- Socket.IO -->
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Dashboard LoRa – AHT20, BMP280, MPU6050</h1>
+    <div id="serialStatus" class="badge">Serial: —</div>
+  </header>
+
+  <!-- Panel de misión -->
+  <section class="cards">
+    <div class="card"><h3>Fase</h3><div id="m-phase">—</div></div>
+    <div class="card"><h3>Tiempo misión</h3><div id="m-time">—</div></div>
+    <div class="card"><h3>Speed</h3><div id="m-speed">—</div></div>
+    <div class="card"><h3>Lat / Lon</h3><div id="m-ll">—</div></div>
+    <div class="card"><h3>Viento</h3><div id="m-wind">—</div></div>
+  </section>
+
+  <!-- Indicadores en vivo -->
+  <section class="cards">
+    <div class="card"><h3>Temp (°C)</h3><div id="v-temp">—</div></div>
+    <div class="card"><h3>Humedad (%)</h3><div id="v-hum">—</div></div>
+    <div class="card"><h3>Presión (Pa)</h3><div id="v-press">—</div></div>
+    <div class="card"><h3>Altitud (m)</h3><div id="v-alt">—</div></div>
+    <div class="card"><h3>Gx (rad/s)</h3><div id="v-gx">—</div></div>
+    <div class="card"><h3>Gy (rad/s)</h3><div id="v-gy">—</div></div>
+    <div class="card"><h3>Gz (rad/s)</h3><div id="v-gz">—</div></div>
+  </section>
+
+  <!-- Mapa + Gráficas -->
+  <section class="grid">
+    <div class="panel">
+      <h2>Mapa & Trayectoria</h2>
+      <div id="map" style="height: 320px; border-radius: 8px;"></div>
+    </div>
+    <div class="panel">
+      <h2>Clima / Entorno</h2>
+      <canvas id="chartEnv" height="160"></canvas>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Giroscopio</h2>
+    <canvas id="chartGyro" height="160"></canvas>
+  </section>
+
+  <section class="panel">
+    <h2>Últimas lecturas</h2>
+    <table id="tbl">
+      <thead>
+        <tr>
+          <th>t(ms)</th><th>Temp</th><th>Hum</th><th>Pres(Pa)</th><th>Alt(m)</th>
+          <th>Gx</th><th>Gy</th><th>Gz</th><th>BMP</th><th>GPS</th><th>GYRO</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <footer><small>UNIVERSIDAD TECNOLÓGICA DE AGUASCALIENTES</small></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
