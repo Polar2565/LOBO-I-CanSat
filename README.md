@@ -86,8 +86,13 @@ El servidor está configurado para trabajar con hardware real (`SIMULATE=false`)
 
 La estación terrestre presenta las variables ambientales e inerciales recibidas, el estado del enlace y el historial de mediciones. La fotografía documenta la operación del dashboard durante las pruebas del equipo.
 
-- [Ver video de la prueba del paracaídas (12 s)](docs/media/01-paracaidas/paracaidas.mp4)
-- [Ver video del lanzamiento del globo y CanSat (26 s)](docs/media/07-lanzamiento/lanzamiento.mp4)
+### Prueba del paracaídas
+
+https://github.com/user-attachments/assets/651109e5-1fc3-4abc-8919-78091ae6f218
+
+### Lanzamiento del globo y CanSat
+
+https://github.com/user-attachments/assets/8f07ed42-425e-4852-9d42-f6bcc1a11dc4
 
 No se incluye una sección de recuperación porque esa etapa no se realizó durante la evidencia disponible. Esta documentación distingue entre lo diseñado, lo probado y lo pendiente.
 
