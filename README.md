@@ -227,8 +227,13 @@ LOBO_I/
 
 ## Autoría
 
-Proyecto del **equipo LOBO I**, Universidad Tecnológica de Aguascalientes. Para preservar la autoría completa, agrega en esta sección los nombres de todos los integrantes, sus responsabilidades y enlaces profesionales.
+Proyecto desarrollado por el **equipo LOBO I** de la Universidad Tecnológica de Aguascalientes:
+
+- **Ing. Javier Solís**
+- **Ing. Ricardo Reyes**
 
 ## Licencia
 
-El paquete declara licencia ISC. Antes de publicar, agrega un archivo `LICENSE` con el nombre del titular o del equipo y confirma que todos los integrantes autorizan la publicación del código y las fotografías.
+Este proyecto se distribuye bajo la [Licencia ISC](LICENSE).
+
+Copyright © 2026 **Ing. Javier Solís** e **Ing. Ricardo Reyes**.
